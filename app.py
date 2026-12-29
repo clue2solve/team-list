@@ -128,7 +128,7 @@ PAGE = """<!doctype html>
   li { margin: .6rem 0; }
   form { margin: .6rem 0; }
 </style>
-<h1>Team list</h1>
+<h1>Our launch list</h1>
 ITEMS
 </html>
 """
